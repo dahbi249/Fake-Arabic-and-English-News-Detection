@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake News Detector</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Fake News Detector</h1>
+        <p class="subtitle">Enter news in <strong>Arabic or English</strong> and the AI will classify it as Real or Fake.</p>
+
+        <form method="POST">
+            <textarea 
+                name="news_text" 
+                placeholder="Write your news article here..." 
+                required></textarea>
+
+            <button type="submit" class="btn">Analyze</button>
+        </form>
+
+        {% if result %}
+            <div class="result-box {{ result }}">
+                <h2>Result: {{ result }}</h2>
+            </div>
+        {% endif %}
+    </div>
+
+</body>
+</html>
